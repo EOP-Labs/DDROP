@@ -3,6 +3,8 @@ The Darkest Dungeon Roster Overhaul Project (DDROP) is designed to organize your
 
 [![Discord Link](https://img.shields.io/discord/713369537948549191?color=red&label=Discord&style=for-the-badge)](https://discord.gg/Epqjm8u2WK)
 
+
+## **Download**
 [![Latest release](https://img.shields.io/github/v/release/EOP-Labs/DDROP?include_prereleases)](https://github.com/EOP-Labs/DDROP/releases)
 
 ## **Release Notes**
