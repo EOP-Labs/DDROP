@@ -17,3 +17,6 @@ The Darkest Dungeon Roster Overhaul Project (DDROP) is designed to organize your
 1. Ctrl+M - create new group(or in UI press "Add group")
 2. Right click on group label - rename/delete group
 3. Left click on group corner - collapse/expand group
+4. Drag hero on group label - add to group
+5. Drag hero to "Ungrouped" button - remove from group
+6. Dragging between groups supported
