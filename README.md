@@ -13,7 +13,7 @@ The Darkest Dungeon Roster Overhaul Project (DDROP) is designed to organize your
 
 ## **Installation**
 
-1. Download and extract DDROP-v0.1.0.zip
+1. Download and extract DDROP-v*.zip
 2. Start Darkest Dungeon
 3. Launch the DDROP executable
 
