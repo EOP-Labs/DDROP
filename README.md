@@ -30,3 +30,13 @@ The Darkest Dungeon Roster Overhaul Project (DDROP) is designed to organize your
 ## **Ingame view**
 
 ![PREVIEW](DDROP_INGAME.png)
+
+## **Build**
+Use CMake 3.20 or newer and Visual Studio with the Desktop development with C++ workload. The first configure downloads the pinned AsmJit source.
+
+```
+cmake -S . -B ../ddrop-build -A x64
+cmake --build ../ddrop-build --config Release
+```
+
+The `Release` directory contains `DDROP.exe` and `DDROPlib.dll`. Keep them in the same directory.
