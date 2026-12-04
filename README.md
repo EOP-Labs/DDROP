@@ -20,3 +20,8 @@ The Darkest Dungeon Roster Overhaul Project (DDROP) is designed to organize your
 4. Drag hero on group label - add to group
 5. Drag hero to "Ungrouped" button - remove from group
 6. Dragging between groups supported
+
+
+## **Ingame view**
+
+![PREVIEW](DDROP_INGAME.png)
